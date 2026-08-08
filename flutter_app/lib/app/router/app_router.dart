@@ -10,15 +10,15 @@ final appRouter = GoRouter(
   routes: [
     GoRoute(
       path: Routes.home,
-      builder: (_, __) => const HomePage(),
+      builder: (_, _) => const HomePage(),
     ),
     GoRoute(
       path: Routes.game,
-      builder: (_, __) => const GamePage(),
+      builder: (_, _) => const GamePage(),
     ),
     GoRoute(
       path: Routes.settings,
-      builder: (_, __) => const SettingsPage(),
+      builder: (_, _) => const SettingsPage(),
     ),
   ],
 );
