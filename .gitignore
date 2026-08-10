@@ -5,9 +5,23 @@ flutter_app/build/
 flutter_app/.flutter-plugins
 flutter_app/.flutter-plugins-dependencies
 
-# Android
+# Android / Gradle
 flutter_app/android/.gradle/
+flutter_app/android/.kotlin/
+flutter_app/android/build/
 flutter_app/android/local.properties
+
+# Unity 6 generated files
+SkeletonApp_Unity6/Library/
+SkeletonApp_Unity6/Temp/
+SkeletonApp_Unity6/Logs/
+SkeletonApp_Unity6/UserSettings/
+SkeletonApp_Unity6/obj/
+SkeletonApp_Unity6/Build/
+SkeletonApp_Unity6/Builds/
+
+# Unity generated Flutter Android export
+flutter_app/android/unityLibrary/
 
 # iOS
 flutter_app/ios/Pods/
